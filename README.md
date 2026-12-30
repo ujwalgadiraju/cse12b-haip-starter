@@ -8,7 +8,7 @@ This is the official Next.js + Tailwind CSS starter template for **CSE12B: Human
 
 1. **Clone & Install:**
    ```bash
-   git clone <your-group-repo-url>
+   git clone [https://github.com/ujwalgadiraju/cse12b-haip-starter.git](https://github.com/ujwalgadiraju/cse12b-haip-starter.git)
    cd haip-starter
    npm install
    ```
